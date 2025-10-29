@@ -1,9 +1,10 @@
 # Sales Performance Dashboard - Data Analysis Project
 
-![Project Status](https://img.shields.io/badge/Status-Analysis%20Complete-brightgreen)
+![Project Status](https://img.shields.io/badge/Status-Dashboard%20Complete-success)
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
 ![Data Analysis](https://img.shields.io/badge/Data%20Analysis-Pandas-orange)
 ![Visualization](https://img.shields.io/badge/Visualization-Matplotlib%2FSeaborn-red)
+![Dashboard](https://img.shields.io/badge/Dashboard-Power%20BI-yellow)
 
 ## 📊 Project Overview
 
@@ -16,6 +17,12 @@ This project demonstrates a complete data analysis workflow for sales performanc
 **Problem:** Sales team missed Q3 revenue targets, leadership needs data-driven insights for strategic decisions.
 
 **Goal:** Create a comprehensive sales performance analysis to guide Q4 resource allocation strategy.
+
+## 📊 Dashboard Preview
+
+![Superstore Sales Dashboard](outputs/dashboards/power_bi_dashboard_screenshot.png)
+
+*Interactive Power BI dashboard featuring executive KPIs, category breakdowns, regional analysis, and monthly trends with dynamic filtering capabilities.*
 
 ## 📈 Key Findings
 
@@ -36,8 +43,10 @@ This project demonstrates a complete data analysis workflow for sales performanc
 │   ├── 01_initial_inspection_and_data_cleaning.ipynb    # Data exploration & cleaning
 │   └── 02_analysis_visualization.ipynb                  # Analysis & insights
 ├── outputs/
-│   ├── dashboards/             # Future dashboard files
-│   └── visualizations/         # Generated charts & graphs
+│   ├── dashboards/             # Completed dashboard files
+│   │   ├── Sales Dashboard.pbix           # Interactive Power BI dashboard
+│   │   └── Sales_Performance_Dashboard.xlsx  # Excel dashboard for offline access
+│   └── visualizations/         # Generated charts & graphs (7 PNG files)
 ├── WORKFLOW.md                 # Detailed project workflow
 └── README.md                   # Project documentation
 ```
@@ -49,6 +58,8 @@ This project demonstrates a complete data analysis workflow for sales performanc
 - **Matplotlib** - Data visualization
 - **Seaborn** - Statistical data visualization
 - **Jupyter Notebooks** - Interactive development environment
+- **Power BI** - Interactive dashboard development
+- **Excel** - Alternative dashboard format for stakeholder access
 
 ## 📋 Analysis Workflow
 
@@ -75,9 +86,10 @@ This project demonstrates a complete data analysis workflow for sales performanc
 - Customer behavior analysis identifying high-value segments
 - Generated 6 publication-ready visualizations
 
-### Stage 5: Dashboard Development 🔄
-- Dashboard-ready dataset prepared
-- Ready for Power BI/Tableau implementation
+### Stage 5: Dashboard Development ✅
+- Interactive Power BI dashboard with executive and operational views
+- Excel dashboard for offline stakeholder access
+- All visualizations integrated into dashboard interfaces
 
 ## 🖼️ Visualizations Generated
 
@@ -90,6 +102,20 @@ This project demonstrates a complete data analysis workflow for sales performanc
 7. **Sub-Category Performance** - Average sales value ranking
 
 All visualizations saved as high-quality PNG files (300 DPI) in `outputs/visualizations/`
+
+## 📊 Dashboard Deliverables
+
+### Power BI Interactive Dashboard (`Sales Dashboard.pbix`)
+- **Executive Summary View:** High-level KPIs and trends for leadership
+- **Operational Deep Dive:** Detailed filters for region, product, and time analysis
+- **Interactive Features:** Dynamic filtering, drill-down capabilities, real-time data refresh
+- **Target Users:** Sales leadership, regional managers, executive team
+
+### Excel Dashboard (`Sales_Performance_Dashboard.xlsx`)
+- **Static Summary:** Key metrics and charts for offline analysis
+- **Stakeholder Access:** Available for team members without Power BI licenses
+- **Printable Format:** Ready for meeting handouts and presentations
+- **Compatibility:** Works across all Microsoft Office versions
 
 ## 💡 Key Business Insights
 
@@ -130,15 +156,8 @@ pip install pandas matplotlib seaborn jupyter
 - **Data Quality:** 9,800 clean records ready for analysis
 - **Coverage:** 4 years of sales data across 4 regions
 - **Categories:** 3 main product categories with multiple sub-categories
-- **Output:** 6 professional visualizations + dashboard-ready dataset
-
-## 🔮 Future Enhancements
-
-- [ ] Interactive Power BI dashboard development
-- [ ] Predictive sales forecasting model
-- [ ] Customer lifetime value analysis
-- [ ] Seasonal trend deep-dive analysis
-- [ ] Competitive analysis integration
+- **Output:** 7 professional visualizations + 2 complete dashboards (Power BI & Excel)
+- **Business Impact:** 3 strategic recommendations with quantified insights
 
 ## 📝 Documentation
 
@@ -157,6 +176,6 @@ This project is for educational and portfolio demonstration purposes.
 
 ---
 
-**Author:** Data Analyst Portfolio Project  
+**Author:** Maverick Adrian Barroso
 **Date:** October 2025  
-**Status:** Analysis Complete, Dashboard Development Ready
+**Status:** Dashboard Complete
